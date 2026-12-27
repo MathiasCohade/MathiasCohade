@@ -2,7 +2,7 @@
 
 ## Tutoring 
 
-* Microeconomics III (Producer Theory) - Exercise sheets and solutions.
+* Microeconomics III (Producer Theory) - Exercise sheets and solutions (in French).
 * Microeconomics IV (General Equilibrium) - Upcoming materials.
 
 ## Research  
